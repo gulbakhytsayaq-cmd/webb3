@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=Бвш, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: white;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      }
+      .container {
+        display: flex;
+      }
+      .line {
+        width: 70px;
+        height: 740px;
+        background-color: #ebf0f5;
+      }
+      .line img {
+        width: 60px;
+        height: 300px;
+      }
+      .firstl {
+        display: flex;
+      }
+      .firstl img {
+        width: 160px;
+        height: 60px;
+      }
+      #search {
+        width: 650px;
+        height: 35px;
+        background-color: #ebf0f5;
+        border-radius: 30px;
+        border: none;
+        margin-top: 10px;
+        padding-left: 40px;
+      }
+      .search-container img.search-icon {
+        position: absolute;
+        left: 10px;
+        top: 48%;
+        transform: translateY(-50%);
+        width: 20px;
+        height: 20px;
+        pointer-events: none;
+      }
+      .search-container {
+        margin-left: 80px;
+      }
+      .online {
+        display: flex;
+        gap: 8px;
+        background-color: #ebf0f5;
+        width: 130px;
+        height: 35px;
+        border: none;
+        border-radius: 30px;
+        text-align: center;
+        color: black;
+        font-size: 16px;
+        margin-left: 50px;
+        margin-top: 10px;
+      }
+      .online img {
+        width: 15px;
+        height: 15px;
+        margin-top: 10px;
+        margin-left: 8px;
+      }
+      .online p {
+        margin-top: 5px;
+      }
+      .scrin img {
+        width: 320px;
+        height: 40px;
+        margin-left: 10px;
+        margin-top: 7px;
+      }
+      .secondl {
+        display: flex;
+        gap: 10px;
+        margin-left: 250px;
+        margin-top: -150px;
+        border-bottom: 1px solid rgb(223, 223, 223);
+      }
+      .secondl img {
+        width: 30px;
+        height: 30px;
+      }
+      .lines {
+        display: flex;
+        flex-direction: column;
+      }
+      .secondl p {
+        font-size: 10px;
+        color: rgb(98, 98, 98);
+        margin-left: 300px;
+        margin-top: 50px;
+      }
+      .thirdl {
+        display: flex;
+      }
+      .thirdl p {
+        font-size: 8px;
+        color: rgb(98, 98, 98);
+        margin-top: 380px;
+        margin-left: 500px;
+      }
+      .icons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .pen {
+        background-color: rgb(182, 237, 249);
+        color: black;
+        width: 160px;
+        height: 55px;
+        border-radius: 15px;
+        border: none;
+        text-align: center;
+        margin-left: 15px;
+        margin-top: 10px;
+      }
+      .pen img {
+        width: 40px;
+        height: 40px;
+        margin-right: 100px;
+        margin-top: 10px;
+      }
+      .pen p {
+        margin-top: -38px;
+        margin-left: 20px;
+      }
+      .photo {
+        background-color: rgb(196, 218, 253);
+        width: 190px;
+        height: 28px;
+        color: black;
+        border: none;
+        border-radius: 30px;
+        margin-left: 15px;
+      }
+      .photo img {
+        width: 22px;
+        height: 22px;
+        margin-left: 12px;
+        margin-top: 4px;
+      }
+      .photo p {
+        font-size: 13px;
+        margin-top: -26px;
+        margin-left: 40px;
+      }
+      .down {
+        display: flex;
+        margin-left: 20px;
+      }
+      .down p {
+        font-size: 13px;
+        margin-top: -2px;
+        margin-left: 15px;
+      }
+      .fiveth img {
+        width: 60px;
+        height: 270px;
+        position: absolute;
+        left: 1480px;
+        top: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="line">
+        <img src="Снимок экрана_13-1-2026_18471_mail.google.com.jpeg" />
+      </div>
+      <div class="lines">
+        <div class="firstl">
+          <img src="Снимок экрана_13-1-2026_19412_mail.google.com.jpeg" />
+          <div class="search-container" style="position: relative">
+            <img
+              class="search-icon"
+              src="Снимок экрана_13-1-2026_191835_mail.google.com.jpeg"
+            />
+            <input type="text" id="search" placeholder="Поиск в почте" />
+          </div>
+          <div class="online">
+            <img
+              style="width: 20px; height: 20px; margin-top: 8px"
+              src="Снимок экрана_13-1-2026_192718_mail.google.com.jpeg"
+            />
+            <p>Онлайн</p>
+            <img
+              style="margin-left: 3px"
+              src="WhatsApp Image 2026-01-13 at 14.21.17.png"
+            />
+          </div>
+          <div class="scrin">
+            <img src="Снимок экрана_13-1-2026_193819_mail.google.com.jpeg" />
+          </div>
+        </div>
+        <div class="forthl">
+          <div class="icons">
+            <div class="pen">
+              <img src="pen.jpeg" />
+              <p>Написать</p>
+            </div>
+            <div class="photo">
+              <img src="photo.jpeg" />
+              <p>Входящие</p>
+            </div>
+            <div class="down">
+              <img
+                style="width: 13px; height: 13px"
+                src="WhatsApp Image 2026-01-13 at 14.21.17.png"
+              />
+              <p>Еще</p>
+            </div>
+          </div>
+        </div>
+        <div class="secondl">
+          <img src="romb.jpeg" />
+          <img src="start.jpeg" />
+          <img src="dot.jpeg" />
+          <p>Новых писем нет</p>
+        </div>
+        <div class="thirdl">
+          <p style="margin-left: 700px">Правила программы Технологий Google</p>
+        </div>
+        <div class="fiveth">
+          <img src="rr.jpeg" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
